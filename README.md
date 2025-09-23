@@ -1,3 +1,4 @@
+<img width="470" height="685" alt="Image" src="https://github.com/user-attachments/assets/85d33a08-296b-46a7-ae61-bb47abce8fc5" />
 # Real-time Chat Application with Agent Assignment
 
 A comprehensive chat application built with Node.js, Express, Socket.io, and React that provides real-time communication between users and support agents with automatic agent assignment.
