@@ -1,4 +1,4 @@
-<img width="470" height="685" alt="Image" src="https://github.com/user-attachments/assets/85d33a08-296b-46a7-ae61-bb47abce8fc5" />
+<img width="400" height="500" alt="Image" src="https://github.com/user-attachments/assets/85d33a08-296b-46a7-ae61-bb47abce8fc5" />
 
 
 # Real-time Chat Application with Agent Assignment
